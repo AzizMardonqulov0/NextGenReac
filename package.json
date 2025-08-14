@@ -1,0 +1,14 @@
+{
+  "name": "nextgenreact",
+  "version": "1.0.0",
+  "description": "this is my freelansiing group website",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "parol123"
+  ],
+  "author": "AzizMardonqulov",
+  "license": "ISC"
+}
